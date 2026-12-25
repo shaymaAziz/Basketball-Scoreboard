@@ -18,6 +18,11 @@ h3 {
   font-size: 40px;
   line-height: 1;
   margin: 0;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+.leader {
+  color: #FFD700; /* ذهب gold فلووووووس*/
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.7), 0 0 24px rgba(255, 215, 0, 0.4);
 }
 
 .container {
