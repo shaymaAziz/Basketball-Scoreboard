@@ -1,7 +1,7 @@
 # Basketball Scoreboard
 
 Interactive web scoreboard for **HOME** and **GUEST** teams, built with HTML5, CSS3, and JavaScript, and served locally with Vite.
-
+Live Demo: https://basketball-scoreboard-ahid.netlify.app/
 ## Features
 
 - `+1`, `+2`, and `+3` controls for each team.
