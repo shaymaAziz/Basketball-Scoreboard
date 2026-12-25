@@ -53,3 +53,11 @@ function reset() {
 }
 
 updateLeader();
+
+window.home1 = home1;
+window.home2 = home2;
+window.home3 = home3;
+window.guest1 = guest1;
+window.guest2 = guest2;
+window.guest3 = guest3;
+window.reset = reset;
