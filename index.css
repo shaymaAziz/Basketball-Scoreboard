@@ -1,0 +1,95 @@
+@font-face {
+  font-family: 'Cursed Timer ULiL';
+  src: url('font/CursedTimerUlil-Aznm.ttf') format('truetype');
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #1B244A;
+  color: #EEEEEE;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 40px;
+  line-height: 1;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: #EEEEEE;
+  width: 575px;
+  height: 385px;
+  max-width: 100%;
+  gap: 32px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.team-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.score-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Cursed Timer ULiL', sans-serif;
+  font-size: 90px;
+  line-height: 1;
+  color: #F94F6D;
+  width: 155px;
+  height: 120px;
+  background-color: #080001;
+  border-radius: 5px;
+  padding-top: 12px;
+}
+
+.score-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  font-family: "Cursed Timer ULiL", sans-serif;
+  font-size: 15px;
+  color: #9AABD8;
+  border-radius: 5px;
+  border: 2px solid #9AABD8;
+  background-color: transparent;
+  padding: 10px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.scoreboard-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 32px;
+  background-color: #1B244A;
+  border-radius: 16px;
+}
+
+.reset-btn {
+  padding: 8px 22px;
+  border-radius: 5px;
+  border: 2px solid #9AABD8;
+  background: transparent;
+  color: #9AABD8;
+  font-family: "Cursed Timer ULiL", sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+}
